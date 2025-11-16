@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Custom Range Slider</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="slider-container">
+      <h2>Custom Range Slider</h2>
+
+      <div class="slider-wrapper">
+        <div class="slider-value">
+          <span>Volume</span>
+          <span id="volumeValue">50%</span>
+        </div>
+        <input
+          type="range"
+          min="0"
+          max="100"
+          value="50"
+          class="slider"
+          id="volumeSlider"
+        />
+      </div>
+
+      <div class="slider-wrapper">
+        <div class="slider-value">
+          <span>Brightness</span>
+          <span id="brightnessValue">75%</span>
+        </div>
+        <input
+          type="range"
+          min="0"
+          max="100"
+          value="75"
+          class="slider"
+          id="brightnessSlider"
+        />
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
